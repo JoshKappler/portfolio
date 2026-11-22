@@ -44,7 +44,6 @@ const projects: Item[] = [
   },
   {
     name: "sixteen",
-    href: "https://www.youtube.com/watch?v=I1aBncW7lgY",
     line: "Minecraft's engine rewritten from scratch in Rust, with terrain that matches the real game block for block. The video has 430K views.",
   },
   {
@@ -85,7 +84,6 @@ const playground: Item[] = [
 const headerLinks: ItemLink[] = [
   { label: "Resume", href: "/resume" },
   { label: "GitHub", href: "https://github.com/JoshKappler" },
-  { label: "YouTube", href: "https://youtube.com/boffy" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/josh-kappler" },
   { label: "Email", href: "mailto:Joshua.Kappler@gmail.com" },
 ];
@@ -248,17 +246,9 @@ export default function Home() {
         tutorials in any language.
       </p>
       <p className="mt-4">
-        I also run Boffy Media LLC, the company behind{" "}
-        <a
-          href="https://youtube.com/boffy"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="underline"
-        >
-          Boffy
-        </a>
-        , a gaming YouTube channel with 2.1M+ subscribers and 270M+ lifetime views
-        across all 136 long-form videos, each one written and presented by me.
+        I also run the media company behind a gaming YouTube channel with 2.1M+
+        subscribers and 270M+ lifetime views across 136 long-form videos, all
+        written and presented by me. Ask me for the channel name.
       </p>
 
       <ItemList title="projects" items={projects} />
