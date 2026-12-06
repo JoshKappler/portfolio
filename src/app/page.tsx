@@ -23,14 +23,23 @@ type Item = { name: string; href?: string; line: string };
 
 const projects: Item[] = [
   {
-    name: "Ask AI",
-    href: "https://dash.generaltranslation.com",
-    line: "The assistant on the General Translation dashboard, live in production. Grounded in the docs, with per-plan model tiers and limits.",
-  },
-  {
     name: "autodemo",
     href: "https://autovid.joshuakappler.com",
     line: "Turns a docs page into a demo video in any language: it builds a real app, drives a real browser and editor, and cuts the video.",
+  },
+  {
+    name: "growth engine",
+    line: "General Translation's outbound: it finds leads, crawls each site for real localization errors, and writes the email around them.",
+  },
+  {
+    name: "sixteen",
+    href: "https://www.youtube.com/watch?v=I1aBncW7lgY",
+    line: "Minecraft's engine rewritten from scratch in Rust, with terrain that matches the real game block for block. The video has 430K views.",
+  },
+  {
+    name: "Ask AI",
+    href: "https://dash.generaltranslation.com",
+    line: "The assistant on the General Translation dashboard, live in production. Grounded in the docs, with per-plan model tiers and limits.",
   },
   {
     name: "memo engine",
@@ -41,11 +50,6 @@ const projects: Item[] = [
     name: "claim wright",
     href: "https://github.com/JoshKappler/claim-wright",
     line: "Insurance claims: Claude reads the documents and a deterministic engine sets the payout. Median error against humans: $0.",
-  },
-  {
-    name: "sixteen",
-    href: "https://www.youtube.com/watch?v=I1aBncW7lgY",
-    line: "Minecraft's engine rewritten from scratch in Rust, with terrain that matches the real game block for block. The video has 430K views.",
   },
   {
     name: "pinch",
@@ -206,7 +210,7 @@ export default function Home() {
       <header className="mt-2 text-center">
         <h1 className="text-3xl">Josh Kappler</h1>
         <p className="mt-1 text-[0.8125rem]">
-          Software Engineer · San Francisco
+          Software Engineer and Marketer · San Francisco
         </p>
         <nav className="mt-4 text-[0.8125rem] print:hidden">
           {headerLinks.map((link) => (
@@ -248,7 +252,8 @@ export default function Home() {
         tutorials in any language.
       </p>
       <p className="mt-4">
-        I also run Boffy Media LLC, the company behind{" "}
+        I also built an audience. I run Boffy Media LLC and grew its YouTube
+        channel,{" "}
         <a
           href="https://youtube.com/boffy"
           target="_blank"
@@ -257,8 +262,9 @@ export default function Home() {
         >
           Boffy
         </a>
-        , a gaming YouTube channel with 2.1M+ subscribers and 270M+ lifetime views
-        across all 136 long-form videos, each one written and presented by me.
+        , from zero to 2.1M+ subscribers and 270M+ views. I wrote and presented
+        all 136 of its long-form videos, which average about 2M views each,
+        hired a team of three, and ran the brand deals myself.
       </p>
 
       <ItemList title="projects" items={projects} />
@@ -277,7 +283,7 @@ export default function Home() {
       </section>
 
       <footer className="mt-14 border-t-2 border-border pt-4 text-center text-xs print:border-t">
-        <p>Josh Kappler · Software Engineer, San Francisco · 2026</p>
+        <p>Josh Kappler · Software Engineer and Marketer, San Francisco · 2026</p>
         <p className="mt-1">
           Founding Developer Experience Engineer, General Translation, Inc., Jul to Sep 2026
         </p>

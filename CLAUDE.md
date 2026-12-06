@@ -18,6 +18,15 @@ understated register: one narrow text column, no hero effects, no webfonts.
   must hold 4.5:1 AA on `--paper` if it ever carries text again.
 - All homepage content lives inline in `src/app/page.tsx` as `projects`,
   `playground`, and `headerLinks` arrays: one line of copy per item.
+- The site reads as both jobs (Josh, 2026-12-06). The label is "Software
+  Engineer and Marketer", each job whole, under the name, in the footer, in
+  the meta description and on the social card; never "half marketer, half
+  engineer". The third letter paragraph gives the channel as a peer of the
+  engineering: what he did, with the numbers (136 long-form videos averaging
+  about 2M views; the 270M is all long-form). `projects` leads with the builds
+  that are both jobs (autodemo, growth engine, sixteen). The growth engine has
+  no public demo, so its entry has no `href` and renders as plain bold. No
+  engineering entry comes off the page to make room.
 - Four client components only. `square-paragraphs.tsx` centers a block's
   last line when a non-Georgia font wraps it short of 85%. `contact-email.tsx`
   copies the address on click. `ink-scale.tsx` rescales the ink filters'
@@ -70,7 +79,8 @@ understated register: one narrow text column, no hero effects, no webfonts.
 - The de Falco crest was taken off the page and the social card on 2026-11-10 at
   Josh's word. `public/crest.png` stays only because Josh's email signature hotlinks
   it. The social card `src/app/opengraph-image.png` comes from
-  `scripts/generate-og-image.html`.
+  `scripts/generate-og-image.html`; its label sets on two lines, the title and then
+  the city, because one line runs into the frame.
 - The footer colophon claims system fonts and no trackers. Adding a webfont,
   analytics, or any third-party script makes it false; update or remove the
   line in the same change.
