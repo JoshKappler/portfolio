@@ -3,7 +3,7 @@ import { ContactEmail } from "@/components/contact-email";
 import { Globe } from "@/components/globe";
 import { InkScale } from "@/components/ink-scale";
 import { SquareParagraphs } from "@/components/square-paragraphs";
-import { DEMO_URL } from "@/lib/site";
+import { BOOKING_URL, DEMO_URL } from "@/lib/site";
 
 /* Phones get the sheet at its full 672px layout width and scale the whole
    render to fit, instead of shrinking the root font. WebKit rasterizes
@@ -92,6 +92,7 @@ const headerLinks: ItemLink[] = [
   { label: "YouTube", href: "https://youtube.com/boffy" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/josh-kappler" },
   { label: "Email", href: "mailto:Joshua.Kappler@gmail.com" },
+  { label: "Book a call", href: BOOKING_URL },
 ];
 
 function ItemList({ title, items }: { title: string; items: Item[] }) {
