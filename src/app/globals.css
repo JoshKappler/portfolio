@@ -71,11 +71,11 @@ main[data-paper]::after {
    whole list is a big enough allocation to crash a phone compositor.
    The 12 and 13px runs take #ink-small, the same recipe at 0.72x, so
    the wear scales with the glyphs. */
-main[data-paper] :is(h1, p, li, button),
+main[data-paper] :is(h1, h2, p, li, button),
 main[data-paper] > div:not(:has(svg)) {
   filter: url(#ink-page);
 }
-main[data-paper] :is(h2, nav, header p, footer p, .text-xs) {
+main[data-paper] :is(nav, header p, footer p, .text-xs) {
   filter: url(#ink-small);
 }
 

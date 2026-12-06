@@ -23,51 +23,51 @@ type Item = { name: string; href?: string; line: string };
 
 const projects: Item[] = [
   {
-    name: "autodemo",
+    name: "Autodemo",
     href: "https://autovid.joshuakappler.com",
     line: "Turns a docs page into a demo video in any language: it builds a real app, drives a real browser and editor, and cuts the video.",
   },
   {
-    name: "growth engine",
-    line: "General Translation's outbound: it finds leads, crawls each site for real localization errors, and writes the email around them.",
+    name: "Go-to-Market System",
+    line: "General Translation's outbound: agents find and score leads, a scout crawls each prospect's site and screenshots every real localization error it finds, and the email is built around them.",
   },
   {
-    name: "sixteen",
+    name: "Sixteen",
     href: "https://www.youtube.com/watch?v=I1aBncW7lgY",
-    line: "Minecraft's engine rewritten from scratch in Rust, with terrain that matches the real game block for block. The video has 430K views.",
+    line: "Minecraft's engine rewritten from scratch in Rust, with terrain that matches the real game block for block. The video has 500K views.",
   },
   {
     name: "Ask AI",
     href: "https://dash.generaltranslation.com",
-    line: "The assistant on the General Translation dashboard, live in production. Grounded in the docs, with per-plan model tiers and limits.",
+    line: "The assistant on the General Translation dashboard, live in production. Before it answers, it searches and reads the docs and checks the user's projects and setup progress, then links the exact pages it used. It streams from a small, fast model, so each answer is quick and cheap.",
   },
   {
-    name: "memo engine",
+    name: "Memo Engine",
     href: DEMO_URL,
     line: "Built for a private credit firm: it reads a deal's docs and writes the credit memo, with every claim cited back to its source page.",
   },
   {
-    name: "claim wright",
+    name: "Claim Wright",
     href: "https://github.com/JoshKappler/claim-wright",
     line: "Insurance claims: Claude reads the documents and a deterministic engine sets the payout. Median error against humans: $0.",
   },
   {
-    name: "pinch",
+    name: "Pinch",
     href: "https://github.com/JoshKappler/apple-watch-claude-code",
     line: "Claude Code driven from an Apple Watch over cellular. Dictate a prompt, pinch to send it, roll the crown to approve diffs, shake to stop.",
   },
   {
-    name: "butler",
+    name: "Butler",
     href: "https://github.com/JoshKappler/butler",
     line: "An open-source voice agent for my Windows PC. Hold a key and talk: it opens apps, reads the screen, and starts Claude Code agents.",
   },
   {
-    name: "autohack",
+    name: "Autohack",
     href: "https://github.com/JoshKappler/autohack",
     line: "An autonomous bug-hunter across seven bounty platforms. It runs hour-long hunts, attacks its own findings, and drafts the reports.",
   },
   {
-    name: "lasso",
+    name: "Lasso",
     href: "https://github.com/JoshKappler/herdr-layout",
     line: "The terminal cockpit I run Claude Code from: a forked multiplexer with live AI summaries on every tab and a subagent viewer.",
   },
@@ -75,12 +75,12 @@ const projects: Item[] = [
 
 const playground: Item[] = [
   {
-    name: "escapement",
+    name: "Escapement",
     href: "https://escapement.joshuakappler.com",
     line: "A perpetual calendar watch simulated gear by gear in the browser: 51 wheels in 26 tested meshes, running at six beats a second.",
   },
   {
-    name: "scuttle",
+    name: "Scuttle",
     href: "https://scuttle.joshuakappler.com",
     line: "A voxel pirate roguelite in the browser. Cannonballs knock out real hull voxels, breaches flood below, and ships list, capsize, and sink.",
   },
@@ -98,7 +98,7 @@ const headerLinks: ItemLink[] = [
 function ItemList({ title, items }: { title: string; items: Item[] }) {
   return (
     <section className="mt-12">
-      <h2 className="text-center text-xs">
+      <h2 className="text-center text-xl">
         {title}
       </h2>
       <ul className="mt-4 space-y-5">
@@ -247,8 +247,8 @@ export default function Home() {
         >
           General Translation
         </a>
-        , where I built the dashboard&apos;s AI assistant, an
-        autonomous outbound growth engine, and a content engine that turns the
+        , where I built the dashboard&apos;s AI assistant, the
+        company&apos;s outbound go-to-market system, and a content engine that turns the
         docs into finished demo videos and clear step-by-step written
         tutorials in any language.
       </p>
@@ -268,12 +268,12 @@ export default function Home() {
         hired a team of three, and ran the brand deals myself.
       </p>
 
-      <ItemList title="projects" items={projects} />
-      <ItemList title="playground" items={playground} />
+      <ItemList title="Projects" items={projects} />
+      <ItemList title="Playground" items={playground} />
 
       <section className="mt-12">
-        <h2 className="text-center text-xs">
-          contact
+        <h2 className="text-center text-xl">
+          Contact
         </h2>
         <div className="relative mt-4 text-center">
           <ContactEmail />
