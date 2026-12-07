@@ -81,7 +81,7 @@ const playground: Item[] = [
   },
   {
     name: "Scuttle",
-    href: "https://scuttle.joshuakappler.com",
+    href: "https://github.com/JoshKappler/scuttle",
     line: "A voxel pirate roguelite in the browser. Cannonballs knock out real hull voxels, breaches flood below, and ships list, capsize, and sink.",
   },
 ];
