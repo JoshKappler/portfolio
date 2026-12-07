@@ -2,6 +2,10 @@
 
 # Portfolio Site
 
+Commits author as Josh Kappler <joshua.kappler@gmail.com> and carry no Co-Authored-By or
+Claude-Session lines (Josh, 2026-12-06): GitHub lists every commit author as a contributor.
+A session whose git identity is Claude sets `git config user.name` and `user.email` first.
+
 Plain single-page personal site. Redesigned 2026-08-26 into a deliberately
 understated register: one narrow text column, no hero effects, no webfonts.
 
