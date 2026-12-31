@@ -238,7 +238,17 @@ export default function Home() {
         myself: tool loops, state machines, memory, routing. No frameworks.
       </p>
       <p className="mt-4">
-        Most recently I was the founding DX Engineer at{" "}
+        I&apos;m the lead producer for social media at{" "}
+        <a
+          href="https://aivideo.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline"
+        >
+          AIVideo.com
+        </a>
+        , a YC-backed AI video platform. Before that I was the founding DX
+        Engineer at{" "}
         <a
           href="https://generaltranslation.com"
           target="_blank"
@@ -249,8 +259,8 @@ export default function Home() {
         </a>
         , where I built the dashboard&apos;s AI assistant, the
         company&apos;s outbound go-to-market system, and a content engine that turns the
-        docs into finished demo videos and clear step-by-step written
-        tutorials in any language.
+        docs into finished demo videos and step-by-step tutorials in any
+        language.
       </p>
       <p className="mt-4">
         I also built an audience. I run Boffy Media LLC and grew its YouTube
@@ -285,6 +295,9 @@ export default function Home() {
 
       <footer className="mt-14 border-t-2 border-border pt-4 text-center text-xs print:border-t">
         <p>Josh Kappler · Software Engineer and Marketer, San Francisco · 2026</p>
+        <p className="mt-1">
+          Lead Producer, Social Media, AIVideo.com, Dec 2026 to present
+        </p>
         <p className="mt-1">
           Founding Developer Experience Engineer, General Translation, Inc., Jul to Sep 2026
         </p>
